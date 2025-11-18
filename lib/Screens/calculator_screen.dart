@@ -18,7 +18,7 @@ class CalculatorScreen extends StatelessWidget {
     final calc = Provider.of<CalculatorProvider>(context);
 
     return Scaffold(
-      backgroundColor: Colors.black,
+      backgroundColor: Colors.green,
       body: SafeArea(
         child: Column(
           children: [
@@ -29,7 +29,7 @@ class CalculatorScreen extends StatelessWidget {
                 child: Text(
                   calc.display,
                   style: const TextStyle(
-                    color: Colors.white,
+                    color: Colors.black,
                     fontSize: 64,
                     fontWeight: FontWeight.w500,
                   ),
@@ -41,7 +41,7 @@ class CalculatorScreen extends StatelessWidget {
               itemCount: buttons.length,
               gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                 crossAxisCount: 3,
-                childAspectRatio: 1.2,
+                childAspectRatio: 1.3,
               ),
               itemBuilder: (context, index) {
                 final btn = buttons[index];
@@ -77,7 +77,7 @@ class CalculatorScreen extends StatelessWidget {
 
   Color _getButtonColor(String btn) {
     if (btn == 'C' || btn == '⌫') return Colors.redAccent;
-    if (['+', '-', 'x', '÷', '='].contains(btn)) return Colors.orange;
+    if (['+', '-', 'x', '÷', '='].contains(btn)) return Colors.purple;
     return Colors.grey[850]!;
   }
 }
