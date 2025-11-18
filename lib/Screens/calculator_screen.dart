@@ -50,10 +50,10 @@ class CalculatorScreen extends StatelessWidget {
                 return GestureDetector(
                   onTap: () => calc.onButtonPressed(btn),
                   child: Container(
-                    margin: const EdgeInsets.all(8),
+                    margin: const EdgeInsets.all(1),
                     decoration: BoxDecoration(
                       color: _getButtonColor(btn),
-                      borderRadius: BorderRadius.circular(12),
+                      borderRadius: BorderRadius.circular(19),
                     ),
                     child: Center(
                       child: Text(
